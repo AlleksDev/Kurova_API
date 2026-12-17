@@ -1,0 +1,1 @@
+//! Kurova · training · application · privacy.

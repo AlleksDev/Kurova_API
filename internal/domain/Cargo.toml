@@ -1,0 +1,11 @@
+[package]
+name = "kurova-training-domain"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[lib]
+path = "lib.rs"
