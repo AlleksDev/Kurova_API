@@ -1,0 +1,15 @@
+{
+  "kurova-training-domain": [],
+  "kurova-training-application": [
+    "kurova-training-domain"
+  ],
+  "kurova-training-infrastructure": [
+    "kurova-training-domain",
+    "kurova-training-application"
+  ],
+  "kurova-training-api": [
+    "kurova-training-domain",
+    "kurova-training-application",
+    "kurova-training-infrastructure"
+  ]
+}
